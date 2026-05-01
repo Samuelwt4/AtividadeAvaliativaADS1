@@ -1,0 +1,29 @@
+{
+  "clientes": [
+    {
+      "nome": "sasas",
+      "email": "sasasas@teste.com",
+      "idade": "12",
+      "tipoCliente": "Pessoa Jurídica",
+      "status": "Ativo",
+      "dataNascimento": "2005-12-17",
+      "interesses": [],
+      "observacoes": "",
+      "id": "6r2b9_kFuiQ"
+    },
+    {
+      "nome": "Bruno",
+      "email": "bruno@teste.com",
+      "idade": "20",
+      "tipoCliente": "Pessoa Física",
+      "status": "Ativo",
+      "dataNascimento": "2004-12-17",
+      "interesses": [
+        "Receber novidades"
+      ],
+      "observacoes": "teste",
+      "id": "90a8yHdBUCY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
